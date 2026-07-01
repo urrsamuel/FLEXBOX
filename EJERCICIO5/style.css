@@ -1,0 +1,22 @@
+.contenedor{
+    display: flex;
+    flex-direction:column;
+    background-color: rgb(0, 0, 0);
+    padding: 10px;
+    height: 200px;
+}
+
+.caja{
+    background-color: bisque;
+    color: black;
+    font-size: 1.5rem;
+    padding: 5px;
+    margin: 5px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.a{flex: 1;}
+.b{flex: 2;}
+.c{flex: 1;}
+

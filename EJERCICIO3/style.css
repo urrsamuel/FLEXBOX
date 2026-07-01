@@ -1,0 +1,19 @@
+.contenedor{
+    display: flex;
+    align-items:center;
+    background-color: rgb(0, 0, 0);
+    height: 200px;
+}
+
+.caja{
+    background-color: bisque;
+    color: black;
+    font-size: 1.5rem;
+    padding: 20px;
+    margin: 5px;
+    border-radius: 8px;
+}
+
+.alto{
+    height: 100px;
+}
